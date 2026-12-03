@@ -111,3 +111,5 @@ Change the image settings in a settings override file: `image.ini.append.php`
     Filters[]
     Filters[]=background=#eee
     Filters[]=flatten
+
+**Official status:** Officially Approved for Exponential 6.
