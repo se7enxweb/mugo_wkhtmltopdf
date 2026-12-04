@@ -2,7 +2,7 @@
 <software>
     <metadata>
         <name>&lt;a href="http://www.mugo.ca"&gt;Mugo wkhtmltopdf&lt;/a&gt;</name>
-        <version>0.0.0.1</version>
+        <version>0.0.0.2</version>
         <status>approved</status>
         <copyright>Copyright (C) 2013 &lt;a href="http://www.mugo.ca"&gt;Mugo Web&lt;/a&gt;</copyright>
         <license>GNU General Public License v2.0</license>

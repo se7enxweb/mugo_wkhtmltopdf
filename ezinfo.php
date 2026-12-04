@@ -11,7 +11,7 @@ class mugo_wkhtmltopdfInfo
     public static function info()
     {
         return array( 'Name' => "mugo_wkhtmltopdf",
-                      'Version' => "0.0.0.1",
+                      'Version' => "0.0.0.2",
                       'Official status' => "Approved",
                       'Copyright' => "Copyright (C) mugoweb; Copyright (C) 2026 7x",
                       'License' => "see the LICENSE file",
